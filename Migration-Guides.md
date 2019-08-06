@@ -1,4 +1,4 @@
-## After PR [#191](/qiwi/pijma/pull/191)
+## PR [#191](/qiwi/pijma/pull/191)
 
 ### What happens?
 
@@ -11,5 +11,5 @@
 
 ### What to do?
 
-1. copy `IconWrapper` component from previous working relase
+1. copy `IconWrapper` component from previous working release
 2. create `WeakIcon` (and `Icon`) component, render new `Icon` or fallbacks components (6) for `question`, `filter-active`, `visa`, `mastercard`, `mir`, `pci-dss`, `mir-accept`, `visa-verified`, `mcsc` icons (5)
