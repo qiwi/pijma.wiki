@@ -1,4 +1,4 @@
-## After PR #191
+## After PR [#191](/qiwi/pijma/pull/191)
 
 ### What`s happens?
 
